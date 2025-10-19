@@ -1,0 +1,842 @@
+* {
+  font-family: Exo, sans-serif;
+}
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  width: 80%;
+  margin: auto;
+}
+
+.py {
+  margin-block: 150px;
+}
+
+div img {
+  width: 100%;
+  display: block;
+}
+
+.align {
+  text-align: center;
+}
+
+.float-l {
+  float: left;
+}
+
+.float-r {
+  float: right;
+}
+
+.clear-fix {
+  clear: both;
+}
+
+.top-0 {
+  top: 0;
+}
+
+.right-0 {
+  right: 0;
+}
+
+.bottom-0 {
+  bottom: 0;
+}
+
+.left-0 {
+  left: 0;
+}
+
+#header {
+  background-color: #f5f3ff;
+  border-bottom: 2px solid #dddddd;
+  margin-bottom: 20px;
+  position: fixed;
+  top: 0;
+  right: 0;
+  left: 0;
+  z-index: 3;
+}
+
+.nav-bar {
+  width: 100%;
+  padding-block: 10px;
+}
+
+.fa-helicopter {
+  margin-right: 10px;
+  color: white;
+  background-color: #7f22fe;
+  padding: 8px;
+  border-radius: 8px;
+}
+
+.nav-bar span {
+  font-size: 24px;
+  font-weight: bolder;
+}
+
+.nav-bar li {
+  display: inline-block;
+  margin-right: 20px;
+}
+
+.nav-bar a {
+  width: fit-content;
+  text-decoration: none;
+  list-style: none;
+
+  color: black;
+}
+
+.a1 a{
+  text-decoration: underline #7f22fe 2px;
+  color: #7f22fe;
+}
+
+
+
+.after {
+  width: fit-content;
+  position: relative;
+}
+
+.after:hover a {
+  color: #7f22fe;
+}
+
+.after::after {
+  content: "";
+  position: absolute;
+  background-color: #7f22fe;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  transition: width 0.5s, color 0.5s;
+}
+
+.after:hover::after {
+  width: 100%;
+}
+
+.img span {
+  background-color: #854cee;
+  color: white;
+  font-size: 14px;
+  position: absolute;
+  top: 0;
+  left: 0;
+  margin: 50px;
+  padding: 5px 10px;
+  border-radius: 25px;
+}
+.img {
+  border: 2px solid #f0f1f3;
+  width: 38%;
+  border-radius: 20px;
+  text-align: center;
+  position: absolute;
+  margin-bottom: 20px;
+}
+.img img {
+  width: 90%;
+  padding: 30px;
+  border-radius: 8%;
+  z-index: 1;
+}
+.Experience {
+  width: 50%;
+  margin-block: 10px;
+}
+
+.sel {
+  margin-block: 25px;
+}
+
+.sel h3,
+h2,
+h4 {
+  display: inline;
+  padding: 20px;
+}
+
+.sel-d {
+  margin-bottom: 20px;
+  align-items: center;
+}
+.sel h2 {
+  font-size: 34px;
+}
+.sel h3 {
+  font-size: 24px;
+}
+.sel h4 {
+  font-size: 14px;
+}
+.span span {
+  padding: 5px 10px;
+  background-color: #a684ff;
+  color: aliceblue;
+  border-radius: 20px;
+  font-weight: 600;
+}
+.DJI h1 {
+  font-size: 48px;
+}
+.DJI p {
+  font-size: 20px;
+}
+h1 span {
+  color: #8e51ff;
+}
+.sel h3 {
+  text-decoration: line-through;
+}
+.sel span {
+  background-color: #ffe2e2;
+  color: #e7000a;
+  padding: 5px 10px;
+  border-radius: 20px;
+}
+.but1 {
+  width: 100%;
+  font-size: 20px;
+  font-weight: 600;
+  border: transparent;
+  background-color: #8e51ff;
+  color: white;
+  padding: 17px;
+  border-radius: 50px;
+  margin: 60px 0 20px 0;
+  transition: transform 0.2s;
+}
+.but1:hover {
+  transform: scale(1.03);
+}
+.but2 {
+  width: 100%;
+  font-size: 20px;
+  font-weight: 600;
+  background-color: transparent;
+  padding: 17px;
+  border-radius: 50px;
+  transition: transform 0.2s;
+  border: 2px solid #dddddd;
+}
+.but2:hover {
+  transform: scale(1.03);
+}
+
+#Specifications {
+  background-color: #f5f3ff;
+  text-align: center;
+  padding-top: 70px;
+}
+
+.table table {
+  width: 100%;
+  padding-block: 20px;
+}
+
+.Compare {
+  margin-bottom: 40px;
+}
+
+.Compare h2 {
+  font-size: 36px;
+}
+
+.Compare h2 span {
+  color: #8e51ff;
+  padding-left: 8px;
+}
+
+.Compare p {
+  font-size: 20px;
+  color: #333;
+}
+
+.table {
+  background-color: white;
+  border-radius: 35px;
+  border: 2px solid #dddddd;
+  padding: 10px 30px;
+}
+
+.table tr td {
+  color: #6a7282;
+}
+
+.table tr td {
+  padding: 25px;
+}
+
+.table .dic {
+  background-color: #ede9fe;
+}
+
+.table th.dic {
+  border-top-left-radius: 30px;
+  border-top-right-radius: 30px;
+}
+
+.table tfoot .dic-tr {
+  border-bottom-left-radius: 30px;
+  border-bottom-right-radius: 30px;
+}
+
+.table .dic h3 {
+  color: #7008e7;
+  font-weight: bold;
+}
+
+.table thead tr th span {
+  color: #6a7282;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.table .dic span {
+  color: #8e51ff;
+}
+
+.table thead tr th {
+  padding-block: 20px;
+}
+
+.table .dic-td {
+  background-color: #8e51ff;
+  width: fit-content;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 15px;
+  margin: auto;
+  font-weight: 600;
+}
+
+.table td.dic-tr {
+  background-color: #ede9fe;
+}
+
+.table tbody td {
+  border-bottom: 1px solid #dddddd;
+}
+
+.table thead th {
+  border-bottom: 1px solid #dddddd;
+}
+
+.table .red {
+  color: #f54a00;
+}
+
+.fa-star,
+.fa-star-half-stroke {
+  color: #fdc700;
+}
+
+.pa {
+  padding-left: 15px;
+}
+
+.fa-video {
+  color: #00b8db;
+  padding-right: 10px;
+}
+.fa-camera {
+  color: #00bba7;
+  padding-right: 10px;
+}
+.fa-battery-full {
+  color: #00c951;
+  padding-right: 10px;
+}
+.fa-satellite-dish {
+  color: #ff6900;
+  padding-right: 10px;
+}
+.fa-gauge-high {
+  color: #fb2c36;
+  padding-right: 10px;
+}
+.fa-shield-halved {
+  color: #00a6f4;
+  padding-right: 10px;
+}
+.fa-scale-balanced {
+  color: #615fff;
+  padding-right: 10px;
+}
+.fa-cloud-rain {
+  color: #2b7fff;
+  padding-right: 10px;
+}
+.fa-dollar-sign {
+  color: #f0b100;
+  padding-right: 10px;
+}
+
+.table .left {
+  text-align: left;
+  color: #000000;
+}
+.table tfoot span {
+  font-weight: 700;
+}
+
+.winner {
+  width: fit-content;
+  padding: 10px;
+  border: 2px solid #99a1af4d;
+  border-radius: 20px;
+  color: #00a63e;
+  background-color: white;
+  text-align: left;
+  margin: auto;
+  margin-block: 50px;
+  padding: 15px;
+}
+.winner div h3,
+p {
+  margin: 0;
+  padding: 0;
+}
+
+.winner .fa-trophy {
+  font-size: 30px;
+  padding-top: 6px;
+  padding-right: 15px;
+  color: #00c951;
+}
+
+table tfoot td .bl {
+  font-weight: 700;
+  color: #000000;
+}
+
+.table tbody .po {
+  color: #000000;
+  font-weight: bolder;
+  font-size: 20px;
+}
+
+.table tfoot .fo {
+  font-size: 19px;
+}
+
+.table tbody .dic-pad {
+  background-color: #ede9fe;
+  color: #7007e6;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+table tfoot td .gray {
+  color: #d1d5dc;
+}
+
+.say {
+  padding: 20px;
+  margin-block: 30px;
+}
+.say h2 {
+  font-size: 36px;
+}
+.say h2 span {
+  color: oklch(0.541 0.281 293.009);
+}
+.absalut {
+  position: absolute;
+}
+.relative {
+  position: relative;
+}
+.fixed {
+  position: fixed;
+  top: 20px;
+}
+.stock {
+  background-color: #ffffff;
+  width: 25%;
+  border: solid 1px #e5e7eb;
+  border-radius: 20px;
+  position: sticky;
+  top: 70px;
+}
+.dis h2 {
+  font-size: 60px;
+}
+.Would h3 {
+  font-size: 24px;
+}
+.wi {
+  background-color: #e5e7eb;
+  width: 70%;
+  height: 15px;
+  border-radius: 7px;
+
+  margin: 6px;
+}
+.yall1 {
+  background-color: #f0b100;
+  width: 70%;
+  height: 15px;
+  border-radius: 7px;
+}
+.yal1 {
+  background-color: #f0b100;
+  width: 25%;
+  height: 15px;
+  border-radius: 7px;
+}
+.yal {
+  background-color: #f0b100;
+  width: 10%;
+  height: 15px;
+  border-radius: 7px;
+}
+.ya {
+  background-color: #f0b100;
+  width: 5%;
+  height: 15px;
+  border-radius: 7px;
+}
+.y {
+  background-color: #f0b100;
+  width: 2%;
+  height: 15px;
+  border-radius: 7px;
+}
+.dis1 {
+  padding-block: 20px;
+}
+.dis2 {
+  padding-bottom: 20px;
+  border-bottom: solid 1px #e5e7eb;
+}
+.Would {
+  padding-bottom: 20px;
+}
+.Marcus {
+  width: 70%;
+  border: solid 2px #e5e7eb;
+  border-radius: 30px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+.left-0 {
+  width: 70%;
+}
+.aimg {
+  width: 10%;
+  padding-inline: 10px;
+}
+.aimg img {
+  border: 1px solid #a684ff;
+  margin-top: 40px;
+  margin-left: 25px;
+  border-radius: 50%;
+}
+.left-r {
+  width: 40%;
+  padding: 30px;
+  padding-block: 15px;
+}
+.right {
+  margin-top: 40px;
+}
+.Prag {
+  margin-inline: 10px;
+  margin-block: 20px;
+  padding-left: 15px;
+}
+
+.right span {
+  background-color: #a07edf4a;
+  color: #5d0ecc;
+  padding: 5px 10px;
+  border-radius: 15px;
+  font-weight: bold;
+}
+.right p {
+  margin-left: 40px;
+  padding-top: 10px;
+}
+.buttomm button {
+  margin-left: 25%;
+
+  padding: 15px 40px;
+  background-color: #8e51ff;
+  color: white;
+  border-radius: 40px;
+  border: solid 1px #8e51ff;
+  font-size: 16px;
+}
+.buttomm button:hover {
+  background-color: white;
+  color: oklch(0.541 0.281 293.009);
+  cursor: pointer;
+}
+
+#Related {
+  background-color: #f7f5ff;
+}
+.hd {
+  margin-block: 60px;
+  padding-top: 50px;
+}
+.hd h2 {
+  font-size: 36px;
+}
+.hd p {
+  font-size: 20px;
+}
+.hd span {
+  color: #7f22fe;
+}
+.amg img {
+  width: 90%;
+  padding: 20px;
+  border-radius: 30px;
+}
+.amg {
+  position: relative;
+  padding-bottom: 20px;
+  margin-right: 18px;
+}
+.Ac {
+  position: absolute;
+  background-color: #00bba7;
+  top: 0;
+  left: 0;
+  z-index: 2;
+  border-radius: 20px;
+  margin: 30px 0 0 30px;
+  padding: 7px;
+  padding-inline: 15px;
+  font-size: 14px;
+}
+.Es {
+  position: absolute;
+  background-color: #00c951;
+  top: 0;
+  left: 0;
+  z-index: 2;
+  border-radius: 20px;
+  margin: 30px 0 0 30px;
+  padding: 7px;
+  padding-inline: 15px;
+  font-size: 14px;
+}
+.Po {
+  position: absolute;
+  background-color: #00b8db;
+  top: 0;
+  left: 0;
+  z-index: 2;
+  border-radius: 20px;
+  margin: 30px 0 0 30px;
+  padding: 7px;
+  padding-inline: 15px;
+  font-size: 14px;
+}
+.Sa {
+  position: absolute;
+  background-color: #ff6900;
+  top: 0;
+  left: 0;
+  z-index: 2;
+  border-radius: 20px;
+  margin: 30px 0 0 30px;
+  padding: 7px;
+  padding-inline: 15px;
+  font-size: 14px;
+}
+.cont {
+  border: solid 0.5px rgba(0, 0, 0, 0.13);
+  background-color: #ffffff;
+  width: 20%;
+  transition: transform 0.5s;
+  margin: 15px;
+  border-radius: 20px;
+  padding-bottom: 20px;
+  padding-inline: 10px;
+}
+.cont:hover .amg {
+  transform: scale(1.02);
+}
+.Pro .Pr {
+  font-size: 20px;
+  font-weight: 600;
+}
+.Pro P {
+  font-size: 14px;
+  padding-top: 15px;
+}
+.l span {
+  font-size: 24px;
+}
+.Add .r span {
+  background-color: #8e51ff;
+  color: white;
+  padding: 10px;
+  border-radius: 20px;
+  font-size: 16px;
+}
+.Add {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  margin-block: 20px;
+}
+.View button {
+  background-color: transparent;
+  border: solid #8e51ff;
+  color: #8e51ff;
+  padding: 15px 40px;
+  margin: 50px;
+  border-radius: 30px;
+  font-size: 16px;
+}
+.View button:hover {
+  background-color: #8e51ff;
+  color: antiquewhite;
+  cursor: pointer;
+}
+
+.unde {
+  background-color: #0f1726;
+  color: #ffffff;
+  padding-block: 20px;
+  width: 100%;
+}
+.div1 {
+  width: 23%;
+  margin: 11px;
+  padding-block: 10px;
+}
+
+.div1 p {
+  line-height: 1.5;
+  padding: 15px;
+}
+.div2 {
+  width: 23%;
+  margin: 11px;
+  padding-block: 10px;
+}
+.div3 {
+  width: 23%;
+  margin: 11px;
+  padding-block: 10px;
+}
+.div4 {
+  width: 23%;
+  margin: 11px;
+  padding-block: 10px;
+}
+.unde .div2 span {
+  display: block;
+  margin-block: 10px;
+}
+.unde .div3 span {
+  display: block;
+  margin-block: 10px;
+}
+.unde .div4 span {
+  display: block;
+  margin-block: 10px;
+}
+.unde h3 {
+  font-size: 20px;
+}
+.unde h2 {
+  font-size: 24px;
+}
+.div1 h2 i {
+  margin-right: 15px;
+}
+.width {
+  color: #99a191;
+  cursor: pointer;
+}
+.width:hover {
+  color: white;
+}
+.fa-facebook {
+  padding: 5px;
+  background-color: #1e2939;
+  border-radius: 5px;
+  margin: 5px;
+}
+.fa-facebook:hover {
+  background-color: rgba(106, 106, 238, 0.95);
+  cursor: pointer;
+}
+.fa-twitter {
+  padding: 5px;
+  background-color: #1e2939;
+  border-radius: 5px;
+  margin: 5px;
+}
+.fa-twitter:hover {
+  background-color: rgba(106, 106, 238, 0.95);
+  cursor: pointer;
+}
+.fa-instagram {
+  padding: 5px;
+  background-color: #1e2939;
+  border-radius: 5px;
+  margin: 5px;
+}
+.fa-instagram:hover {
+  background-color: rgb(226, 43, 144);
+  cursor: pointer;
+}
+.fa-square-youtube {
+  padding: 5px;
+  background-color: #1e2939;
+  border-radius: 5px;
+  margin: 5px;
+}
+.fa-square-youtube:hover {
+  background-color: red;
+  cursor: pointer;
+}
+.bor {
+  border-bottom: solid 2px #172030;
+  padding-bottom: 30px;
+}
+.paypal {
+  width: 5%;
+  background-color: white;
+
+  padding: 10px;
+  border-radius: 5px;
+}
+.master {
+  width: 2%;
+  background-color: white;
+  margin-inline: 30px;
+  padding: 10px;
+  border-radius: 5px;
+}
+.visa {
+  width: 5%;
+  background-color: white;
+  padding: 10px;
+  border-radius: 5px;
+}
+.Terms {
+  margin-top: 30px;
+}
+.i i {
+  padding: 10px;
+}
